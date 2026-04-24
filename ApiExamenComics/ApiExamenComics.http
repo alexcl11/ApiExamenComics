@@ -1,0 +1,6 @@
+@ApiExamenComics_HostAddress = http://localhost:5269
+
+GET {{ApiExamenComics_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
